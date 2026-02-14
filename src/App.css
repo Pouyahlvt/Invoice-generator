@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+body {
+  overflow-y: scroll; /* keeps scroll functionality */
+}
+body::-webkit-scrollbar {
+  display: none; /* hides scrollbar in WebKit browsers */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.color {
+  color: #573a3a;
+}
+
+.font-farsi {
+  font-family: sans-serif;
+}
+
+@theme {
+  --color-one: #2a2c2e;
+  --color-two: #4577b0;
+  --color-three: #0b2c51;
+  --color-four: #bbcbde;
+  --color-five: #573a3a;
+}
+
+@keyframes border-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 300% 50%;
+  }
+}
+
+@keyframes form-animation {
+  0%   {left:-1000px; top:0px;}
+  100%  {left:0px; top:0px;}
+}
+
+.form-animate {
+  animation-name: form-animation;
+  animation-duration: 1s;
+}
+
+.animate-border {
+  animation: border-flow 2s linear infinite;
+}
